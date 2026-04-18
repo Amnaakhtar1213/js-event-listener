@@ -16,13 +16,13 @@ This project shows how to use **JavaScript event listeners** to change the conte
 1.  **HTML**
 2.  **CSS**
 3.  **JAVASCRIPT**
-4.  
+
 
 ----
 
 ##  hOW TO rUN
 
-[Click here to view the repositoru](https://github.com/Amnaakhtar1213/js-event-listener.git)
+[Click here to view the repository](https://github.com/Amnaakhtar1213/js-event-listener.git)
 ```bash
 
 git clone https://github.com/Amnaakhtar1213/js-event-listener.git
