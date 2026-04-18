@@ -1,4 +1,4 @@
-##   EVENT-LISTENER-PROJECT
+##  MOUSE-EVENTS
 
 This project shows how to use **JavaScript event listeners** to change the content and background color of a (box) while interacting with a (button).
 
@@ -20,7 +20,7 @@ This project shows how to use **JavaScript event listeners** to change the conte
 
 ----
 
-##  hOW TO rUN
+##  How to run
 
 [Click here to view the repository](https://github.com/Amnaakhtar1213/js-event-listener.git)
 ```bash
