@@ -1,0 +1,37 @@
+
+body {
+  margin: 0;
+  height: 100vh; 
+  display: flex;
+  justify-content: center;   
+  align-items: center;  
+}
+#container{
+  width: 500px;
+  height: 500px;
+  background-color: rgb(226, 230, 210);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+   border-radius: 70px;
+
+}
+
+#myBox{
+  width: 230px;
+  height: 200px;
+  background-color: lightgreen;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  border-radius: 20px;
+}
+#myBtn{
+  font-size: 3rem;
+  border-radius: 20px;
+  margin-top: 100px;
+  border: none;
+}
